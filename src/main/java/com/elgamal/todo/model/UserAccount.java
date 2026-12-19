@@ -28,6 +28,9 @@ public class UserAccount {
     public String getPassword() { return password; }
     public void setPassword(String password) { this.password = password; }
 
+    public String getPasswordHash() { return password; }
+    public void setPasswordHash(String passwordHash) { this.password = passwordHash; }
+
     public String getRole() { return role; }
     public void setRole(String role) { this.role = role; }
 }
